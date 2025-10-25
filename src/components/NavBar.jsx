@@ -1,6 +1,10 @@
 import {navLinks} from "../constants";
 
 const NavBar = () => {
+    const handleClick = (e) => {
+        e.preventDefault();
+    };
+
     return (
         <header>
             <nav>
@@ -9,7 +13,7 @@ const NavBar = () => {
                 <ul>
                     {navLinks.map(({ label }) => (
                         <li key={label}>
-                            <a href={label}>{label}</a>
+                            <a href="#" onClick={handleClick}>{label}</a>
                         </li>
                     ))}
                 </ul>
